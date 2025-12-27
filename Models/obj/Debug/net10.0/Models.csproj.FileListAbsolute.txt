@@ -1,0 +1,5 @@
+C:\Users\omerc\Desktop\Hanım\Reservation\Models\obj\Debug\net10.0\Models.csproj.AssemblyReference.cache
+C:\Users\omerc\Desktop\Hanım\Reservation\Models\obj\Debug\net10.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omerc\Desktop\Hanım\Reservation\Models\obj\Debug\net10.0\Models.AssemblyInfoInputs.cache
+C:\Users\omerc\Desktop\Hanım\Reservation\Models\obj\Debug\net10.0\Models.AssemblyInfo.cs
+C:\Users\omerc\Desktop\Hanım\Reservation\Models\obj\Debug\net10.0\Models.csproj.CoreCompileInputs.cache
